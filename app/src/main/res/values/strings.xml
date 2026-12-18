@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketPilot</string>
+    <string name="tagline">用自然语言操控 Android 的 GUI Agent</string>
+
+    <string name="section_permissions">权限</string>
+    <string name="section_model">模型（OpenAI 兼容接口）</string>
+    <string name="section_task">任务</string>
+    <string name="section_log">运行日志</string>
+
+    <string name="status_unknown">正在检查无障碍服务状态…</string>
+    <string name="status_accessibility_on">无障碍服务：已连接</string>
+    <string name="status_accessibility_off">无障碍服务：未开启（Agent 需要它读取屏幕并执行点击）</string>
+
+    <string name="action_open_accessibility">开启无障碍</string>
+    <string name="action_overlay_permission">悬浮窗权限</string>
+    <string name="action_show_overlay">显示悬浮球</string>
+    <string name="action_start">开始执行</string>
+    <string name="action_stop">停止</string>
+    <string name="action_close_overlay">关闭悬浮球</string>
+
+    <string name="hint_base_url">Base URL，例如 https://api.deepseek.com/v1</string>
+    <string name="hint_api_key">API Key（只保存在本机）</string>
+    <string name="hint_model">模型名，例如 deepseek-chat</string>
+    <string name="hint_max_steps">最大步数</string>
+    <string name="hint_settle">每步等待(ms)</string>
+    <string name="hint_task">描述要完成的任务，例如：打开设置，连接 Wi-Fi Home-5G</string>
+
+    <string name="overlay_channel_name">PocketPilot 悬浮球</string>
+    <string name="overlay_notification_title">PocketPilot 正在运行</string>
+    <string name="overlay_notification_text">点按回到控制台，长按悬浮球可停止任务</string>
+
+    <string name="accessibility_label">PocketPilot 屏幕操控</string>
+    <string name="accessibility_description">允许 PocketPilot 读取当前屏幕的控件信息并执行点击、滑动、输入等操作，用于自动化完成任务。</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">#F6F7FB</color>
+    <color name="card">#FFFFFF</color>
+    <color name="stroke">#E3E7EF</color>
+    <color name="on_surface">#141A21</color>
+    <color name="on_surface_variant">#5B6673</color>
+    <color name="primary">#2F6BFF</color>
+    <color name="primary_dark">#1E4FD1</color>
+    <color name="accent">#12B76A</color>
+
+    <color name="log_background">#0D131A</color>
+    <color name="log_title">#8EA3B8</color>
+    <color name="log_text">#C9E3FF</color>
+
+    <color name="bubble_bg">#2F6BFF</color>
+    <color name="bubble_running">#12B76A</color>
+</resources>
